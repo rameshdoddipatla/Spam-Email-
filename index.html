@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>Spam Email Classifier</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Spam Email Classifier</h1>
+
+        <p class="subtitle">
+            Check whether a message is Spam or Not Spam
+        </p>
+
+        <textarea
+            id="message"
+            placeholder="Enter your message here...">
+        </textarea>
+
+        <button onclick="checkSpam()">
+            Check Message
+        </button>
+
+        <div class="result">
+
+            <h2 id="output"></h2>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
